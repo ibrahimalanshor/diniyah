@@ -1,5 +1,5 @@
 ---
-title: 'Al-Wajibat: Pentingnya Mengenal Syirik'
+title: 'Al-Wajibat: Syirik Akbar'
 section: syarah-al-wajibat
 publishedAt: 2026-12-09 20:00:00
 ---

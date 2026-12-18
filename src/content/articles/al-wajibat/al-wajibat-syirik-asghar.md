@@ -1,7 +1,7 @@
 ---
-title: 'Al-Wajibat: Pentingnya Mengenal Syirik'
+title: 'Al-Wajibat: Syirik Asghar'
 section: syarah-al-wajibat
-publishedAt: 2026-12-09 20:00:00
+publishedAt: 2026-12-10 20:00:00
 ---
 
 Syirik asghar disebutkan untuk membedakan hukum pelakunya dengan syirik akbar.
